@@ -1,7 +1,7 @@
 ## Hi there 👋
 Abinandha here....
 
-I'm a *Bvoc Mathematics and Artificial Intelligence Graduate*, Currently working as a **AI intern at Axys technologies**.
+I'm a *Bvoc Mathematics and Artificial Intelligence Graduate*, Currently working as a **AI Engineer at Axys technologies**.
 
 
 <!--
